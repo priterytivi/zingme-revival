@@ -40,6 +40,8 @@ Cách để khởi chạy server:
 - Tìm đến file APK cần vá đó và chọn "Full edit", sau đó chọn "Decode partial files"
 - Chọn mục "File" và nhấn "Smail"
 - Khi nó load xong bấm vào phần tìm kiếm và tìm "IP_SERVER_APK" (File APK đó đã được đổi sang dòng link này để vá dễ dàng hơn)
-- Sau khi nó ra kết quả hãy bấm vào phần "Input keyword to search và dán link IP mà mình đã tái tạo server (Nếu nó được mở cổng port ngoài 80 hãy gắn thêm số port để vá, ví dụ: "192.36.67.9:36")
+- Sau khi nó ra kết quả hãy bấm vào phần "Input keyword to search"  và dán link IP mà mình đã tái tạo server (Nếu nó được mở cổng port ngoài 80 hãy gắn thêm số port để vá, ví dụ: "192.36.67.9:36")
 - Sau đó bấm ok, thoát ra và bấm vào nút cờ lê
 - Khi nó đã được vá thành công thì có thể tải file APK đã vá và thưởng thức 
+
+Note: Đây là dự án hồi sinh không chính thức nhằm đưa ứng dụng đó hoạt động trở lại thay vì nó chỉ là một con app vô dụng ngay sau khi ZingMe chính thức ngừng hoạt động từ năm 2020, dự án này cũng không kết nối đến máy chủ của VNG và cũng không được phía VNG ủng hộ hay tài trợ, đây là một dự án phi lợi nhuận nên rất mong mọi người không sử dụng dự án này cho mục đích thương mại 
