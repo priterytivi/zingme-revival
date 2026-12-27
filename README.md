@@ -29,7 +29,7 @@ Tất cả các chức năng chưa hoạt động đó trong tương lai sẽ s�
 
 Cách để khởi chạy server:
 - Chuẩn bị một con máy chạy Windows Server 2012 hoặc Windows 8 trở lên
-- Mở CMD và chạy lệnh này để mở port: "netsh advfirewall firewall add rule name="HTTP Port 80" dir=in action=allow protocol=TCP localport=80" (Nếu thích mở cổng khác có thể chỉnh sang số port mình muốn mở)
+- Mở CMD ở quyền Administrator và chạy lệnh này để mở port: "netsh advfirewall firewall add rule name="HTTP Port 80" dir=in action=allow protocol=TCP localport=80" (Nếu thích mở cổng khác có thể chỉnh sang số port mình muốn mở)
 - Tạo ra thư mục riêng và dán file server.js đã tải về trên Github
 - Mở CMD và gõ lệnh điều hướng thư mục đã dán file server.js ở đó
 - Chạy lệnh "node server.js" để khởi chạy (Khi chạy xong nó sẽ đưa ra một số file mới được tạo trên server đó)
