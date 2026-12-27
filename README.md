@@ -19,6 +19,8 @@
 - Thay tên tài khoản và mật khẩu 
 - Mục Album
 
+Tất cả các chức năng chưa hoạt động đó trong tương lai sẽ sớm được sửa lại ở các cập nhật code phiên bản mới
+
 Để có thể chạy được nó và vá lại ứng dụng mạng xã hội này cần có điều kiện sau:
 - Có app ZingMe bản cũ (Do bản đời đầu rất khó kiếm trên trong Github này tôi sẽ để file APK ở đây)
 - Node JS (Bản từ v18 trở lên)
