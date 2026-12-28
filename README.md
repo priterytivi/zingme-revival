@@ -54,7 +54,8 @@ Cách để khởi chạy server:
 - Sau khi nó ra kết quả hãy bấm vào phần "Input keyword to search"  và dán link IP mà mình đã tái tạo server (Nếu nó được mở cổng port ngoài 80 hãy gắn thêm số port để vá, ví dụ: "192.36.67.9:36")
 - Sau đó bấm ok, thoát ra và bấm vào nút cờ lê
 - Khi nó đã được vá thành công thì có thể tải file APK đã vá và thưởng thức
+(Ngoài ra có cách sửa file trên Windows nhưng vì khó vá nên mình đã chỉ cách tối ưu và nhanh nhất :D)
 
-Ngoài ra có cách sửa file trên Windows nhưng vì khó vá nên mình đã chỉ cách tối ưu và nhanh nhất :D
+Để có thể cài đặt trực tiếp tài khoản của mình trên trình duyệt, hãy vào cái đoạn link này cùng với IP server mà mình đã tạo: http://IP_SERVER_APP/taikhoan
 
 Note: Đây là dự án hồi sinh không chính thức nhằm đưa ứng dụng đó hoạt động trở lại thay vì nó chỉ là ứng dụng vô dụng khi ZingMe chính thức ngừng hoạt động từ năm 2020, dự án này cũng không kết nối đến máy chủ của VNG và cũng không được phía VNG ủng hộ hay tài trợ, đây là một dự án phi lợi nhuận nên rất mong mọi người không sử dụng dự án này cho mục đích thương mại 
