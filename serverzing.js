@@ -1,6 +1,6 @@
 // Server thay thế Zing Me (Node.js, không cần npm install)
 const http = require('http'), fs = require('fs'), path = require('path'), crypto = require('crypto'), zlib = require('zlib');
-const IP = '103.69.188.234', PORT = 80, BASE = 'http://' + IP;
+const IP = '0.0.0.0', PORT = 80, BASE = 'http://' + IP;
 process.chdir(__dirname);
 fs.mkdirSync('uploads', { recursive: true });
 const read = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch (e) { if (e.code === 'ENOENT') return d; throw e; } };
